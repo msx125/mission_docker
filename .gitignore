@@ -1,0 +1,25 @@
+@'
+# OS / IDE
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Docker
+*.tar
+.env
+.env.*
+
+# Maven (Spring Boot)
+target/
+
+# Node(혹시 섞일 경우 대비)
+node_modules/
+
+# PHP(향후 composer 쓸 때)
+vendor/
+
+# Logs
+*.log
+'@ | Set-Content -Encoding UTF8 .gitignore
